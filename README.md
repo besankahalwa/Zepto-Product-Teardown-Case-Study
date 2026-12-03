@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="zepto-cover.png"
+       width="100%"
+       alt="Beyond the Basket - Zepto Product Teardown">
+</p>
 # Zepto-Product-Teardown-Case-Study
 # Beyond the Basket
 ### Improving Category Discovery in Quick Commerce
