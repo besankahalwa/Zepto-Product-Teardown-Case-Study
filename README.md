@@ -3,9 +3,9 @@
        width="100%"
        alt="Beyond the Basket - Zepto Product Teardown">
 </p>
-# Zepto-Product-Teardown-Case-Study
-# Beyond the Basket
-### Improving Category Discovery in Quick Commerce
+**Zepto-Product-Teardown-Case-Study**
+ **Beyond the Basket**
+ **Improving Category Discovery in Quick Commerce**
 
 **Product Teardown | Zepto | Product Management**
 
