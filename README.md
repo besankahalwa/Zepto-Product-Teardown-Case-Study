@@ -46,9 +46,7 @@ The proposed solution would be evaluated across three dimensions:
 - **Engagement:** Increase in interactions with relevant recommendations.
 - **Business Impact:** Incremental cross-category conversions and revenue.
 Guardrail metrics would monitor recommendation relevance, user experience and shopping journey friction.
-## Case Study Deliverable
-**[View Complete Product Teardown (PDF)](Zepto_Product_Teardown.pdf)**
-The presentation covers the problem context, product opportunity, proposed solution, MVP framework, user experience and measurement approach.
+
 ---
 ## Project Details
 | Attribute | Description |
